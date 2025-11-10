@@ -1,4 +1,5 @@
 *.ipynb_checkpoints
+project_filebrowser.db
 __pycache__/
 .DS_Store
 .env
